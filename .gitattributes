@@ -1,0 +1,8 @@
+# Linguist overrides - make Python the primary language
+# See: https://github.com/github-linguist/linguist/blob/master/docs/overrides.md
+
+# Mark frontend as vendored (excluded from language stats)
+frontend/** linguist-vendored
+
+# Explicitly mark Python files
+*.py linguist-detectable
